@@ -1,0 +1,26 @@
+==================================================
+        REHAB TRAINER - LOCAL XAI / LIME REPORT          
+==================================================
+Date & Time : 2026-07-26 20:05:18
+Exercise    : Squat
+Total Reps  : 10
+
+--- RULE-BASED POSTURE WARNINGS ---
+  • Neck not neutral — look straight ahead (105 frames)
+  • Knee past toes — sit back more (11 frames)
+  • Heels lifting — press heels down (22 frames)
+  • Lower back rounding — brace your core (2 frames)
+  • Leaning too far forward — chest up (2 frames)
+
+--- LIME MODEL FEATURE IMPORTANCE DRIVERS ---
+  • LIME Feature Driver: knee_angle > 126.32: -0.11 (Active in 122 frames)
+  • LIME Feature Driver: knee_angle > 126.32: -0.12 (Active in 117 frames)
+  • LIME Feature Driver: knee_distance <= 124.76: 0.56 (Active in 91 frames)
+  • LIME Feature Driver: knee_distance <= 124.76: 0.55 (Active in 76 frames)
+  • LIME Feature Driver: hip_angle > 119.63: -0.10 (Active in 63 frames)
+  • LIME Feature Driver: knee_angle > 126.32: -0.10 (Active in 48 frames)
+  • LIME Feature Driver: hip_angle > 119.63: -0.11 (Active in 45 frames)
+  • LIME Feature Driver: knee_angle > 126.32: -0.13 (Active in 37 frames)
+  • LIME Feature Driver: hip_angle > 119.63: -0.09 (Active in 31 frames)
+  • LIME Feature Driver: knee_distance <= 124.76: 0.57 (Active in 18 frames)
+==================================================
